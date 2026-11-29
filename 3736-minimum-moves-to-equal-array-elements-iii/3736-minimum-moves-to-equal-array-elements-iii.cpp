@@ -1,12 +1,14 @@
 class Solution {
 public:
     int minMoves(vector<int>& nums) {
-        int mx=0;
-        int sum=0;
-        for(int x:nums){
-            mx=max(mx,x);
-            sum+=x;
+
+        int mx = *max_element(nums.begin(), nums.end());
+        int ans = 0;
+
+        for(int x : nums) {
+            ans += (mx - x);
         }
-        return mx*nums.size()-sum;
+
+        return ans;
     }
 };
