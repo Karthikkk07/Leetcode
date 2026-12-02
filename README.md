@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Karthikkk07/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Karthikkk07/Leetcode/tree/master/0263-ugly-number) |
 | [0282-expression-add-operators](https://github.com/Karthikkk07/Leetcode/tree/master/0282-expression-add-operators) |
+| [0412-fizz-buzz](https://github.com/Karthikkk07/Leetcode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Karthikkk07/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Karthikkk07/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Karthikkk07/Leetcode/tree/master/0877-stone-game) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Karthikkk07/Leetcode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Karthikkk07/Leetcode/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/Karthikkk07/Leetcode/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Karthikkk07/Leetcode/tree/master/0735-asteroid-collision) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Karthikkk07/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Karthikkk07/Leetcode/tree/master/3360-stone-removal-game) |
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Karthikkk07/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Karthikkk07/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0402-remove-k-digits](https://github.com/Karthikkk07/Leetcode/tree/master/0402-remove-k-digits) |
+| [0412-fizz-buzz](https://github.com/Karthikkk07/Leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Karthikkk07/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Karthikkk07/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Karthikkk07/Leetcode/tree/master/0678-valid-parenthesis-string) |
