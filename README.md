@@ -308,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Karthikkk07/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/Karthikkk07/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Karthikkk07/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Karthikkk07/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
 | ------- |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Karthikkk07/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2484-count-palindromic-subsequences](https://github.com/Karthikkk07/Leetcode/tree/master/2484-count-palindromic-subsequences) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Karthikkk07/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Karthikkk07/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
