@@ -909,4 +909,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Karthikkk07/Leetcode/tree/master/0802-find-eventual-safe-states) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Karthikkk07/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
