@@ -1,17 +1,24 @@
 #include <bits/stdc++.h>
 using namespace std;
-
+ 
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int threshold = nums.size() / 2;
-        unordered_map<int, int> frequencies;
+        int candidate = 0;
+        int balance = 0;
         for (int value : nums) {
-            frequencies[value]++;
-            if (frequencies[value] > threshold) {
-                return value;
+            if (balance == 0) {
+                candidate = value;
+            }
+ 
+            if (value == candidate) {
+                balance++;
+            } else {
+                balance--;
             }
         }
-        return -1;
+ 
+        return candidate;
     }
 };
+ 
